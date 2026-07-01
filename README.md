@@ -1,1 +1,1 @@
-# tradu-o_br_fallout
+Projeto de tradução em ptbr para o jogo fallout 1
